@@ -1,4 +1,4 @@
-# PacienciaFlet app
+# Paciencia Flet app
 
 ## Run the app
 
